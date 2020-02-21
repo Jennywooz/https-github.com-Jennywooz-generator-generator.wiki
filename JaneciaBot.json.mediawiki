@@ -1,0 +1,10 @@
+Welcome to the https-github.com-Jennywooz-generator-generator wiki!
+
+{
+    "batchcomplete": "",
+    "query": {
+        "tokens": {
+            "csrftoken": "3346bf0684af026a36cd53090f75dae45e4f2a6f+\\"
+        }
+    }
+}
